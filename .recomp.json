@@ -1,0 +1,15 @@
+{
+  "$schema": "https://recomp.fyi/schema/v1.json",
+  "game": "Monster Truck Madness 64",
+  "system": "N64",
+  "type": "decomp",
+  "status": "paused",
+  "project": "mtm64_remix",
+  "toolchain": "splat",
+  "original": {
+    "region": "USA",
+    "serial": "NM3E",
+    "revision": "0"
+  },
+  "notes": "Matching progress is 58.29% bytes · 164/234 functions as of December 3, 2026. Work on the listed target is paused. Splat is the planned export layout."
+}
